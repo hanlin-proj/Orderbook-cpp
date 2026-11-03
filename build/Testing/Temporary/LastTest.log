@@ -1,0 +1,192 @@
+Start testing: Jul 19 15:58 EDT
+----------------------------------------------------------
+1/7 Testing: Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_GoodTillCancel.txt"
+1/7 Test: Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_GoodTillCancel.txt"
+Command: "/Users/chl/Files/Study/cpp_proj/orderbook/build/orderbook_tests" "--gtest_filter=Tests/OrderbookTestsFixture.OrderbookTestSuite/0" "--gtest_also_run_disabled_tests"
+Directory: /Users/chl/Files/Study/cpp_proj/orderbook/build
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_GoodTillCancel.txt"" start time: Jul 19 15:58 EDT
+Output:
+----------------------------------------------------------
+Running main() from /Users/chl/Files/Study/cpp_proj/orderbook/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tests/OrderbookTestsFixture.OrderbookTestSuite/0
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tests/OrderbookTestsFixture
+[ RUN      ] Tests/OrderbookTestsFixture.OrderbookTestSuite/0
+[       OK ] Tests/OrderbookTestsFixture.OrderbookTestSuite/0 (0 ms)
+[----------] 1 test from Tests/OrderbookTestsFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_GoodTillCancel.txt"" end time: Jul 19 15:58 EDT
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_GoodTillCancel.txt"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/7 Testing: Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_FillAndKill.txt"
+2/7 Test: Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_FillAndKill.txt"
+Command: "/Users/chl/Files/Study/cpp_proj/orderbook/build/orderbook_tests" "--gtest_filter=Tests/OrderbookTestsFixture.OrderbookTestSuite/1" "--gtest_also_run_disabled_tests"
+Directory: /Users/chl/Files/Study/cpp_proj/orderbook/build
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_FillAndKill.txt"" start time: Jul 19 15:58 EDT
+Output:
+----------------------------------------------------------
+Running main() from /Users/chl/Files/Study/cpp_proj/orderbook/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tests/OrderbookTestsFixture.OrderbookTestSuite/1
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tests/OrderbookTestsFixture
+[ RUN      ] Tests/OrderbookTestsFixture.OrderbookTestSuite/1
+[       OK ] Tests/OrderbookTestsFixture.OrderbookTestSuite/1 (0 ms)
+[----------] 1 test from Tests/OrderbookTestsFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_FillAndKill.txt"" end time: Jul 19 15:58 EDT
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_FillAndKill.txt"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/7 Testing: Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_FillOrKill_Hit.txt"
+3/7 Test: Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_FillOrKill_Hit.txt"
+Command: "/Users/chl/Files/Study/cpp_proj/orderbook/build/orderbook_tests" "--gtest_filter=Tests/OrderbookTestsFixture.OrderbookTestSuite/2" "--gtest_also_run_disabled_tests"
+Directory: /Users/chl/Files/Study/cpp_proj/orderbook/build
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_FillOrKill_Hit.txt"" start time: Jul 19 15:58 EDT
+Output:
+----------------------------------------------------------
+Running main() from /Users/chl/Files/Study/cpp_proj/orderbook/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tests/OrderbookTestsFixture.OrderbookTestSuite/2
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tests/OrderbookTestsFixture
+[ RUN      ] Tests/OrderbookTestsFixture.OrderbookTestSuite/2
+[       OK ] Tests/OrderbookTestsFixture.OrderbookTestSuite/2 (0 ms)
+[----------] 1 test from Tests/OrderbookTestsFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_FillOrKill_Hit.txt"" end time: Jul 19 15:58 EDT
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_FillOrKill_Hit.txt"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/7 Testing: Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_FillOrKill_Miss.txt"
+4/7 Test: Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_FillOrKill_Miss.txt"
+Command: "/Users/chl/Files/Study/cpp_proj/orderbook/build/orderbook_tests" "--gtest_filter=Tests/OrderbookTestsFixture.OrderbookTestSuite/3" "--gtest_also_run_disabled_tests"
+Directory: /Users/chl/Files/Study/cpp_proj/orderbook/build
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_FillOrKill_Miss.txt"" start time: Jul 19 15:58 EDT
+Output:
+----------------------------------------------------------
+Running main() from /Users/chl/Files/Study/cpp_proj/orderbook/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tests/OrderbookTestsFixture.OrderbookTestSuite/3
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tests/OrderbookTestsFixture
+[ RUN      ] Tests/OrderbookTestsFixture.OrderbookTestSuite/3
+[       OK ] Tests/OrderbookTestsFixture.OrderbookTestSuite/3 (0 ms)
+[----------] 1 test from Tests/OrderbookTestsFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_FillOrKill_Miss.txt"" end time: Jul 19 15:58 EDT
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_FillOrKill_Miss.txt"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+5/7 Testing: Tests/OrderbookTestsFixture.OrderbookTestSuite/"Cancel_Success.txt"
+5/7 Test: Tests/OrderbookTestsFixture.OrderbookTestSuite/"Cancel_Success.txt"
+Command: "/Users/chl/Files/Study/cpp_proj/orderbook/build/orderbook_tests" "--gtest_filter=Tests/OrderbookTestsFixture.OrderbookTestSuite/4" "--gtest_also_run_disabled_tests"
+Directory: /Users/chl/Files/Study/cpp_proj/orderbook/build
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Cancel_Success.txt"" start time: Jul 19 15:58 EDT
+Output:
+----------------------------------------------------------
+Running main() from /Users/chl/Files/Study/cpp_proj/orderbook/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tests/OrderbookTestsFixture.OrderbookTestSuite/4
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tests/OrderbookTestsFixture
+[ RUN      ] Tests/OrderbookTestsFixture.OrderbookTestSuite/4
+[       OK ] Tests/OrderbookTestsFixture.OrderbookTestSuite/4 (0 ms)
+[----------] 1 test from Tests/OrderbookTestsFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Cancel_Success.txt"" end time: Jul 19 15:58 EDT
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Cancel_Success.txt"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+6/7 Testing: Tests/OrderbookTestsFixture.OrderbookTestSuite/"Modify_Side.txt"
+6/7 Test: Tests/OrderbookTestsFixture.OrderbookTestSuite/"Modify_Side.txt"
+Command: "/Users/chl/Files/Study/cpp_proj/orderbook/build/orderbook_tests" "--gtest_filter=Tests/OrderbookTestsFixture.OrderbookTestSuite/5" "--gtest_also_run_disabled_tests"
+Directory: /Users/chl/Files/Study/cpp_proj/orderbook/build
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Modify_Side.txt"" start time: Jul 19 15:58 EDT
+Output:
+----------------------------------------------------------
+Running main() from /Users/chl/Files/Study/cpp_proj/orderbook/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tests/OrderbookTestsFixture.OrderbookTestSuite/5
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tests/OrderbookTestsFixture
+[ RUN      ] Tests/OrderbookTestsFixture.OrderbookTestSuite/5
+[       OK ] Tests/OrderbookTestsFixture.OrderbookTestSuite/5 (0 ms)
+[----------] 1 test from Tests/OrderbookTestsFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Modify_Side.txt"" end time: Jul 19 15:58 EDT
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Modify_Side.txt"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+7/7 Testing: Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_Market.txt"
+7/7 Test: Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_Market.txt"
+Command: "/Users/chl/Files/Study/cpp_proj/orderbook/build/orderbook_tests" "--gtest_filter=Tests/OrderbookTestsFixture.OrderbookTestSuite/6" "--gtest_also_run_disabled_tests"
+Directory: /Users/chl/Files/Study/cpp_proj/orderbook/build
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_Market.txt"" start time: Jul 19 15:58 EDT
+Output:
+----------------------------------------------------------
+Running main() from /Users/chl/Files/Study/cpp_proj/orderbook/build/_deps/googletest-src/googletest/src/gtest_main.cc
+Note: Google Test filter = Tests/OrderbookTestsFixture.OrderbookTestSuite/6
+[==========] Running 1 test from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 1 test from Tests/OrderbookTestsFixture
+[ RUN      ] Tests/OrderbookTestsFixture.OrderbookTestSuite/6
+[       OK ] Tests/OrderbookTestsFixture.OrderbookTestSuite/6 (0 ms)
+[----------] 1 test from Tests/OrderbookTestsFixture (0 ms total)
+
+[----------] Global test environment tear-down
+[==========] 1 test from 1 test suite ran. (0 ms total)
+[  PASSED  ] 1 test.
+<end of output>
+Test time =   0.00 sec
+----------------------------------------------------------
+Test Passed.
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_Market.txt"" end time: Jul 19 15:58 EDT
+"Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_Market.txt"" time elapsed: 00:00:00
+----------------------------------------------------------
+
+End testing: Jul 19 15:58 EDT
