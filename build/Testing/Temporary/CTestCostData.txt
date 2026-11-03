@@ -1,8 +1,0 @@
-Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_GoodTillCancel.txt" 1 0.00468433
-Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_FillAndKill.txt" 1 0.00380321
-Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_FillOrKill_Hit.txt" 1 0.00384046
-Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_FillOrKill_Miss.txt" 3 0.00110479
-Tests/OrderbookTestsFixture.OrderbookTestSuite/"Cancel_Success.txt" 3 0.00100579
-Tests/OrderbookTestsFixture.OrderbookTestSuite/"Modify_Side.txt" 3 0.000983583
-Tests/OrderbookTestsFixture.OrderbookTestSuite/"Match_Market.txt" 1 0.00280071
----
