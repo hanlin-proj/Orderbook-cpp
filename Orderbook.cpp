@@ -30,11 +30,10 @@ void Orderbook::PruneGoodForDayOrders()
 
         {
             std::unique_lock ordersLock{ordersMutex_};
-            if (shutdown_.load(std::memory_order_acquire) ||
-                shutdownConditionVariable_.wait_for(ordersLock, till, [this] { return shutdown_.load(); }))
-                {
-                    return;
-                }
+            if (shutdownConditionVariable_.wait_for(ordersLock, till, [this] { return shutdown_.load(); }))
+            {
+                return;
+            }
         }
 
         OrderIds orderIds;
