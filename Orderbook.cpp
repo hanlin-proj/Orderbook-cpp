@@ -31,7 +31,7 @@ void Orderbook::PruneGoodForDayOrders()
         {
             std::unique_lock ordersLock{ordersMutex_};
             if (shutdown_.load(std::memory_order_acquire) ||
-                shutdownConditionVariable_.wait_for(ordersLock, till) == std::cv_status::no_timeout)
+                shutdownConditionVariable_.wait_for(ordersLock, till, [this] { return shutdown_.load(); }))
                 {
                     return;
                 }
@@ -269,7 +269,7 @@ Trades Orderbook::MatchOrders ()
         auto& order = bids.front();
         if (order->GetOrderType() == OrderType::FillAndKill)
         {
-            CancelOrder(order->GetOrderId());
+            CancelOrderInternal(order->GetOrderId());
         }
     }
     if (!asks_.empty())
@@ -278,7 +278,7 @@ Trades Orderbook::MatchOrders ()
         auto& order = asks.front();
         if (order->GetOrderType() == OrderType::FillAndKill)
         {
-            CancelOrder(order->GetOrderId());
+            CancelOrderInternal(order->GetOrderId());
         }
     }
     
@@ -292,12 +292,21 @@ Orderbook::Orderbook(): ordersPruneThread_{ [this] {PruneGoodForDayOrders();} }
 
 Orderbook::~Orderbook()
 {
-    shutdown_.store(true, std::memory_order_release);
+    {
+        std::scoped_lock ordersLock{ ordersMutex_ };
+        shutdown_.store(true);
+    }
     shutdownConditionVariable_.notify_one();
     ordersPruneThread_.join();
 }
 
 Trades Orderbook::AddOrder(OrderPointer order)
+{
+    std::scoped_lock ordersLock{ordersMutex_};
+    return AddOrderInternal(order);
+}
+
+Trades Orderbook::AddOrderInternal(OrderPointer order)
 {
     if (orders_.contains(order->GetOrderId()))
     {
@@ -362,23 +371,19 @@ void Orderbook::CancelOrder(OrderId orderId)
 
 Trades Orderbook::ModifyOrder(OrderModify order)
 {
+    std::scoped_lock ordersLock{ ordersMutex_ };
     OrderType orderType;
 
+    if (!orders_.contains(order.GetOrderId()))
     {
-        std::scoped_lock ordersLock{ ordersMutex_ };
-
-        if (!orders_.contains(order.GetOrderId()))
-        {
-            return {};
-        }
-
-        const auto& [existingOrder, _] = orders_.at(order.GetOrderId());
-        orderType = existingOrder->GetOrderType();
-        
+        return {};
     }
 
-    CancelOrder(order.GetOrderId());
-    return AddOrder( order.ToOrderPointer(orderType) );
+    const auto& [existingOrder, _] = orders_.at(order.GetOrderId());
+    orderType = existingOrder->GetOrderType();
+
+    CancelOrderInternal(order.GetOrderId());
+    return AddOrderInternal( order.ToOrderPointer(orderType) );
 
 }
 
@@ -390,6 +395,7 @@ std::size_t Orderbook::Size() const
     
 OrderbookLevelInfos Orderbook::GetOrderInfos() const 
 {
+    std::scoped_lock ordersLock{ ordersMutex_ };
     LevelInfos bidInfos, askInfos;
     bidInfos.reserve(orders_.size());
     askInfos.reserve(orders_.size());
